@@ -1,36 +1,109 @@
-h1 {
-    display: block;
-    font-size: medium;
-    font-weight: bold;
-    color: rgb(0, 0, 0);
-
-}
-body{
-    background-color: rgb(167, 177, 210);
-    text-align: center;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-img{
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 5px solid  #000000;
-
-}
-button {
-    padding: 12px 25px;
-    font-size: 16px;
-    background-color: rgb(174, 125, 219);
-    color: cadetblue;
-    border: 3px solid #d7c2c2;
-    border-radius: 15px;
-    cursor: pointer;
+/* Body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #1f2937;
+    line-height: 1.6;
 }
 
-button :hover {
-    background-color: purple;
-    transition: 0.1s;
+/* Header */
+header {
+    background-color: #0f172a;
     color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #92b7ec;
+}
+
+/* Main */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Profile */
+.profile {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.profile img {
+    width: 400px;
+    height: 350px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+.card img
+{
+    width: 200px;
+    height: 180px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background-color: #e5e7eb;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+}
+
+/* Text */
+.muted {
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+/* Button */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #6b7280;
 }
